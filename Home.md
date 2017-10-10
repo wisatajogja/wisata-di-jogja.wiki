@@ -1,0 +1,9 @@
+# Paket Wisata di Jogja
+
+Yang suka selfie ditengah obyek alam yang indah, nampaknya wajib untuk selfie nih ditengah hutan pinus Mangunan. Berada di [https://thefastdiet.co.uk/forums/users/wisatajogja](https://thefastdiet.co.uk/forums/users/wisatajogja) barisan tengah pohon besar seperti ini pastinya bisa membuat foto selfie yang luar biasa ya. Lokasi hutan pinus ini ke arah yang akan Anda kunjungi ke kuburan para Raja di Imogiri.
+
+Mereka akan membuat Anda cemas dari waktu ke waktu (saya mendengar seseorang membandingkannya dengan nyamuk), namun pada akhirnya sepeda motor adalah cara termudah untuk sampai di suatu tempat di Yogyakarta. Jadi ketika saya ingin mengunjungi Candi Prambanan, saya memesan tur dengan [paket wisata jogja](https://rentalmobilyogyakarta.net/paket-wisata-jogja) dan berakhir di belakang sepeda motor, berkendara melewati desa-desa kecil, menikmati angin sejuk yang sangat dibutuhkan. Ternyata: Saya seperti sepeda motor selama saya berada di salah satu.
+
+Seperti beberapa dari Anda tahu saya belajar bahasa jogja dan menangis secara teratur saat saya mencoba memahami tata bahasa jogja. Sebenarnya, butuh satu bulan untuk mengatakan beberapa hal yang bisa saya katakan hanya dalam sehari setelah satu jam belajar bahasa Indonesia. Mengapa? 1) - Tata bahasa sangat sederhana dan 2) metode pengajaran di Desa Bahasa sangat menyenangkan. Saya tidak akan pernah lupa bagaimana mengatakan "Saya lapar" atau "Saya mengantuk" dalam Bahasa Indonesia selama sisa hidup saya.
+
+Selanjutnya, kami memutuskan untuk tersesat di banyak jalur Kota Gede dan menyadari bagaimana kota tua itu seperti labirin. Lorong-lorong kecil menyebabkan rumah-rumah tampak menarik dan ini [https://www.storeboard.com/wisatadijogja](https://www.storeboard.com/wisatadijogja) adalah tempat fotografer dalam diriku sedikit gila. Banyak rumah berwarna cerah dan menampilkan kebun yang rumit.
